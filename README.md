@@ -1,5 +1,25 @@
 # Stellar Event Hub
 
+
+A modern React + Tailwind CSS landing page for Stellar workshops, hackathons, meetups, webinars, and community events.
+
+## Getting Started
+
+Install dependencies and run the React/Vite development server:
+
+```bash
+npm install
+npm run dev
+```
+
+Build for production:
+
+```bash
+npm run build
+```
+
+This project does not use Python for the app runtime. It uses React, Vite, and Tailwind CSS.
+
 ## 🌟 Overview
 
 Stellar Event Hub is a centralized platform for discovering, organizing, and participating in events across the Stellar ecosystem.
@@ -156,3 +176,4 @@ To become the primary event discovery and community engagement platform for the 
 ## 📄 License
 
 MIT License
+
